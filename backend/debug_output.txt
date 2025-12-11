@@ -1,0 +1,10 @@
+------------------------------
+USERS:
+ID: 1 | Username: 'lala' | IsStaff: False
+ID: 2 | Username: 'Muavia' | IsStaff: True
+------------------------------
+LATEST 5 BLOGS:
+ID: 3 | Title: 'Ahmed Muavia' | Author: 'lala'
+ID: 2 | Title: 'weqs' | Author: 'lala'
+ID: 1 | Title: 'Data Breaching' | Author: 'lala'
+------------------------------
