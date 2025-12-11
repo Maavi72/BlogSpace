@@ -90,5 +90,5 @@ npm run dev
 
 ---
 
-**⭐ Star this repo if you found it helpful!**![Uploading login.png…]()
+**⭐ Star this repo if you found it helpful!
 
